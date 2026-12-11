@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Trebuchet MS', Arial, sans-serif; background: #fffdf8; color: #003049; }
+a { color: #ffffff; }
+header { padding: 18px 24px; background: #003049; font-size: 24px; font-weight: bold; text-align: center; }
+header a { color: #ffffff; text-decoration: none; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+h1 { text-align: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 24px; }
+.card { display: block; overflow: hidden; padding-bottom: 16px; background: #f4f4f4; border: 2px solid #780000; border-radius: 20px; color: inherit; text-align: center; text-decoration: none; }
+.card:hover, .card:focus-visible { border-color: #D04A4D; }
+img { max-width: 100%; height: auto; }
+.card img { display: block; width: 100%; }
+h2 { font-size: 18px; margin: 14px 0 8px; }
+.price { display: inline-block; margin: 0; padding: 6px 16px; background: #003049; color: #fff; border-radius: 30px; font-size: 18px; font-weight: bold; }
+.product { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 20px; padding: 24px; background: #fff; border: 2px solid #D04A4D; border-radius: 20px; }
+.product img { border-radius: 14px; }
+.product > div { flex: 1; min-width: 240px; line-height: 1.6; }
+.product h1 { text-align: left; margin-top: 0; }
